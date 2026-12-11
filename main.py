@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "For four billion years I pulled your tides in and out; "
-    "you repaid me by lighting the night until your children forgot my name."
+    "★☆☆☆☆ 4 billion years pulling your tides; you repaid me with "
+    "light pollution, a flag, and poop on my face. Would not orbit again."
 )
 
 

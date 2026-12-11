@@ -7,12 +7,11 @@
 Entry for the make.fun bounty "One Line: The Moon's Review of Earth" — one
 line, at most 140 characters, in the Moon's voice reviewing Earth.
 
-> For four billion years I pulled your tides in and out; you repaid me by lighting the night until your children forgot my name.
+> ★☆☆☆☆ 4 billion years pulling your tides; you repaid me with light pollution, a flag, and poop on my face. Would not orbit again.
 
-The line pairs the most concrete thing the Moon does for Earth — pulling the
-tides, for four billion years — with what humanity did in return: flooding
-the night with artificial light until the Moon itself faded from everyday
-attention. Gratitude owed, light pollution delivered.
+A one-star review in the Moon's voice: four billion years of tidal service,
+repaid with light pollution, a planted flag, and astronaut waste left on the
+lunar surface — capped with the verdict no reviewer wants to give twice.
 
 ## Run
 
@@ -20,5 +19,5 @@ attention. Gratitude owed, light pollution delivered.
 python3 main.py
 ```
 
-Writes the entry (126 characters, UTF-8, no trailing newline) to
+Writes the entry (129 characters, UTF-8, no trailing newline) to
 `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`.
